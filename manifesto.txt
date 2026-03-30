@@ -1,0 +1,4 @@
+Open Source Manifest
+Date: Mon Mar 30 14:45:52 UTC 2026
+
+I use git regularly. Freedom for me means free will. I would like to build green infra and share it with everyone. Open source encourages collaboration and innovation.
